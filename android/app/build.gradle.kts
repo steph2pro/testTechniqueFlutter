@@ -8,7 +8,8 @@ plugins {
 android {
     namespace = "com.example.text_technique"
     compileSdk = flutter.compileSdkVersion
-    ndkVersion = flutter.ndkVersion
+    // Remplacez cette ligne pour spécifier manuellement la version NDK
+    ndkVersion = "27.0.12077973" // Version requise par path_provider_android
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
